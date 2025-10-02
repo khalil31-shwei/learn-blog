@@ -1,0 +1,8 @@
+#section{
+background-color: antiquewhite; border: solid 1px red;}
+#Aboutus{background-color: rgb(102, 201, 141);}
+#service{background-color: rgb(102, 201, 141);}
+#easyapplay{background-color: rgb(102, 201, 141);}
+#nav ul { list-style: none;
+margin: 0; padding: 20px; display: flex; justify-content: space-between;}
+#footer{background-color: antiquewhite;border: solid 1px red}
